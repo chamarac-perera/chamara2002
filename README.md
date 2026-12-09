@@ -1,19 +1,19 @@
 <!-- ======================= HEADER ======================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Chamara%20Perera&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20ML%20Enthusiast%20%E2%80%A2%20Cloud%20Builder&descAlignY=58&descSize=18" width="100%" alt="Chamara Perera"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Chamara%20Perera&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20ML%20Enthusiast%20%E2%80%A2%20Cloud%20Builder&descAlignY=58&descSize=18" width="100%" alt="Chamara C. Perera"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chamara+Perera;IT+Undergraduate+%40+SLIIT;Building+ML-powered+web+platforms;From+database+to+deployment;Always+learning%2C+always+shipping" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chamara+C.+Perera;IT+Undergraduate+%40+SLIIT;Building+ML-powered+web+platforms;From+database+to+deployment;Always+learning%2C+always+shipping" alt="Typing intro"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/chamara-perera-04b2b3285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://linkedin.com/in/chamarac-perera/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:lccperera2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://x.com/chamara__2002"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://instagram.com/chamara.2002"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://www.facebook.com/profile.php?id=100040341138536"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
-  <img src="https://komarev.com/ghpvc/?username=chamara2002&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
+  <a href="https://x.com/chamarac_perera"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="https://instagram.com/chamarac.perera/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://web.facebook.com/chamarac.perera2002/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+  <img src="https://komarev.com/ghpvc/?username=chamarac-perera&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views"/>
 </p>
 
 <br/>
@@ -35,7 +35,7 @@
       </table>
     </td>
     <td width="50%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/chamara2002/chamara2002/output/coding-card.svg" width="100%" alt="Code card"/>
+      <img src="https://raw.githubusercontent.com/chamarac-perera/chamarac-perera/output/coding-card.svg" width="100%" alt="Code card"/>
     </td>
   </tr>
 </table>
@@ -101,15 +101,15 @@
 <h2>GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chamara2002/chamara2002/main/profile-3d-contrib/profile-3d.svg" width="100%" alt="Contributions, languages and stats"/>
+  <img src="https://raw.githubusercontent.com/chamarac-perera/chamarac-perera/main/profile-3d-contrib/profile-3d.svg" width="100%" alt="Contributions, languages and stats"/>
 </p>
 
 <br/>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=chamara2002&theme=tokyonight&hide_border=true&background=00000000"/>
-    <img src="https://streak-stats.demolab.com?user=chamara2002&theme=default&hide_border=true&background=00000000" width="520" alt="GitHub streak"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=chamarac-2002&theme=tokyonight&hide_border=true&background=00000000"/>
+    <img src="https://streak-stats.demolab.com?user=chamarac-perera&theme=default&hide_border=true&background=00000000" width="520" alt="GitHub streak"/>
   </picture>
 </p>
 
@@ -117,8 +117,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chamara2002/chamara2002/output/github-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/chamara2002/chamara2002/output/github-snake.svg" width="100%" alt="Contribution snake"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chamarac-perera/chamarac-perera/output/github-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/chamarac-perera/chamarac-perera/output/github-snake.svg" width="100%" alt="Contribution snake"/>
   </picture>
 </p>
 
